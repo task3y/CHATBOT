@@ -17,7 +17,7 @@ const App = () => {
   const generateBotResponse = async (history) => {
     const updateHistory = (text, isError = false) => {
       setChatHistory((prev) => [
-        ...prev.filter((msg) => msg, text !== "Thimking..."),
+        ...prev.filter((msg) => msg.text !== "Thinking..."),
         { role: "model", text, isError },
       ]);
     };
