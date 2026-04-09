@@ -61,7 +61,7 @@ const App = () => {
         <div className="chatbot-header">
           <div className="header-info">
             <ChatbotIcon />
-            <h2 className="logo-text">Chatbot</h2>
+            <h2 className="logo-text">Skye</h2>
           </div>
           <button className="material-symbols-rounded">
             keyboard_arrow_down
